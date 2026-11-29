@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/duke-logo.webp" alt="Duke logo" width="360">
-</p>
-
 <h1 align="center">Duke</h1>
 
 <p align="center">
